@@ -1,0 +1,20 @@
+{
+  "TaskName": "ctms",
+  "TaskDescription": "Controllable-pulse transcranial magnetic stimulation measurement at source-defined pulse widths before or after ballistic thumb-abduction training.",
+  "SamplingFrequency": 2000.050001251724,
+  "PowerLineFrequency": "n/a",
+  "RecordingDuration": 493.58766,
+  "RecordingType": "continuous",
+  "EMGReference": "n/a",
+  "EMGGround": "n/a",
+  "EMGPlacementScheme": "Other",
+  "EMGPlacementSchemeDescription": "EMG1 is the trained abductor pollicis brevis muscle; EMG2 is the untrained abductor digiti minimi muscle, as stated by the source README.",
+  "HardwareFilters": "n/a",
+  "SoftwareFilters": "n/a",
+  "EEGChannelCount": 0,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 2,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1
+}

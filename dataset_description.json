@@ -1,0 +1,39 @@
+{
+  "Name": "Data supporting “Behavioural learning engages intrinsic plasticity in the human motor cortex”",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Benjamin Clennell",
+    "Binyu Luo",
+    "Kei Tung Lam",
+    "Yu Hu",
+    "Angel V. Peterchev",
+    "Ricci Hannah"
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "The study was approved by the Research Ethics Committee at King’s College London (Project ID: HR-24/25-39903)."
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "NEMAR raw MATLAB trial-to-BDF converter",
+      "Version": "1.0",
+      "Description": "Concatenates source trials within each source-defined cTMS block without filtering, resampling, or amplitude scaling; source trial boundaries and labels are retained as events."
+    }
+  ],
+  "HowToAcknowledge": "Please cite the versioned KORDS data record https://doi.org/10.18742/34807857.v1 and the associated preprint https://doi.org/10.64898/2026.11.19.767269.",
+  "SourceDatasets": [
+    {
+      "DOI": "10.18742/34807857.v1",
+      "URL": "https://doi.org/10.18742/34807857.v1",
+      "Version": "1"
+    },
+    "https://doi.org/10.18742/34807857.v1"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.18742/34807857.v1",
+    "https://doi.org/10.18742/c.8820267.v1",
+    "https://doi.org/10.64898/2026.11.19.767269"
+  ]
+}

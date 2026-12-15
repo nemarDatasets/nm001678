@@ -1,0 +1,4 @@
+name	type	units	sampling_frequency	low_cutoff	high_cutoff	description
+EMG1	EMG	n/a	2000.050001251724	n/a	n/a	Abductor pollicis brevis surface EMG; source channel EMG1.
+TMS	TRIG	n/a	2000.050001251724	n/a	n/a	TMS trigger waveform; source channel TMS.
+EMG2	EMG	n/a	2000.050001251724	n/a	n/a	Abductor digiti minimi surface EMG; source channel EMG2.

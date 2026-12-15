@@ -1,0 +1,4 @@
+1.0.0 2026-12-15
+  - Converted all source raw TMS-EMG trials into BDF recordings grouped by participant and source-defined block.
+  - Preserved trial boundaries and source TrialType labels in events.tsv.
+  - Omitted behavioural accelerometry, cTMS waveform resources, and derived results from this EMG conversion.

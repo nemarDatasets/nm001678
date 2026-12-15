@@ -1,0 +1,16 @@
+{
+  "onset": {
+    "Description": "Trial onset within the concatenated source block.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Duration of the complete source trial.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Original source TrialType string; PW encodes pulse width and the suffix is the source intensity setting."
+  },
+  "trial_number": {
+    "Description": "Original TrialNum stored in the source MATLAB trial file."
+  }
+}
