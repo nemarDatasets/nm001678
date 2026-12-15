@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data supporting “Behavioural learning engages intrinsic plasticity in the human motor cortex”",
-  "description": "A BIDS derivative conversion of the TMS-EMG recordings from a study of intrinsic plasticity in the human motor cortex during behavioural motor learning. It contains 37 participants and 185 blocks recorded before and after training (5, 30 and 60 minutes post), using controllable-pulse TMS (cTMS). EMG was recorded from abductor pollicis brevis and abductor digiti minimi, with trial boundaries and labels retained as events.",
-  "methods_description": "Single-pulse cTMS-evoked EMG was recorded from two hand muscles in two pre-training and three post-training sessions. Source trials were concatenated within each block without filtering, resampling or scaling. The source trials have a sampling rate of about 2000 Hz, although the manuscript reports acquisition at 5000 Hz.",
+  "description": "A BIDS derivative conversion of the TMS-EMG recordings from a study of intrinsic plasticity in the human motor cortex during behavioural motor learning. It covers 37 participants, 185 blocks and 35,150 trials of controllable-pulse TMS (cTMS) measured before training and 5, 30 and 60 minutes after training. EMG was recorded from the abductor pollicis brevis and abductor digiti minimi, with a trigger channel preserved alongside.",
+  "methods_description": "Raw source TMS-EMG trials were concatenated in trial order within each participant and source-defined cTMS block, with no filtering, resampling or amplitude scaling. Trial boundaries and trial type labels were retained as events. Sessions correspond to two pre-training blocks and three post-training blocks. The manuscript reports acquisition at 5000 Hz, but the deposited trials are at about 2000 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -91,7 +91,8 @@
     ".bdf",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "36d42437b57e103931ceba149c594036acaac5af444d26cc0fb30c2d06086779"
+  "source_hash": "f76ceca9eb462d624a34629279b575c2c848f172f1fd3c1a62ce6c2e1260c84e"
 }
