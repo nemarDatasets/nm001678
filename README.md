@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001678-blue)](https://doi.org/10.82901/nemar.nm001678)
+
 # Data supporting “Behavioural learning engages intrinsic plasticity in the human motor cortex”
 
 This derivative BIDS conversion contains the complete TMS-EMG portion of version 1 of the pinned KORDS data record (37 participants, 185 source-defined blocks, and 35,150 source trial files). The associated manuscript reports acquisition at 5000 Hz, while every deposited source trial is already at 2000.050001 Hz; the upstream downsampling method and software are not documented.
