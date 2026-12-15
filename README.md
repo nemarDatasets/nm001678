@@ -1,6 +1,6 @@
 # Data supporting “Behavioural learning engages intrinsic plasticity in the human motor cortex”
 
-This raw BIDS conversion contains the complete TMS-EMG portion of version 1 of the pinned KORDS data record (37 participants, 185 source-defined blocks, and 35,150 source trial files).
+This derivative BIDS conversion contains the complete TMS-EMG portion of version 1 of the pinned KORDS data record (37 participants, 185 source-defined blocks, and 35,150 source trial files). The associated manuscript reports acquisition at 5000 Hz, while every deposited source trial is already at 2000.050001 Hz; the upstream downsampling method and software are not documented.
 
 ## Source and scope
 
@@ -12,7 +12,7 @@ Each source folder S1-S37 maps one-to-one to sub-01 through sub-37; the source p
 
 ## Conversion
 
-Within each participant and source block, the acquisition-software trial arrays were concatenated in TrialNum order. No filtering, resampling, interpolation, re-referencing, or amplitude scaling was applied. The deposited sampling frequency is the time-vector-derived 2000.050001 Hz present in every source block. Source channels EMG1 (abductor pollicis brevis), TMS (trigger), and EMG2 (abductor digiti minimi) are preserved. Physical units are `n/a` because the source registry record and included README do not document them. BDF data records pad each output by less than 0.4 seconds; the source-sample duration is 23.616171 hours and the final header-derived recording duration is 23.620854 hours.
+Within each participant and source block, the deposited trial arrays were concatenated in TrialNum order. This BIDS conversion applied no additional filtering, resampling, interpolation, re-referencing, or amplitude scaling. The associated manuscript reports that EMG was acquired at 5000 Hz with a 10–2000 Hz hardware bandpass and a 50 Hz Hum Bug noise eliminator. The source-deposited sampling frequency is the time-vector-derived 2000.050001 Hz present in every source block, so the dataset is labeled as a derivative; the source does not document how or when it was downsampled. Source channels EMG1 (abductor pollicis brevis), TMS (trigger), and EMG2 (abductor digiti minimi) are preserved. Physical units are `n/a` because the source registry record and included README do not document them. BDF data records pad each output by less than 0.4 seconds; the source-sample duration is 23.616171 hours and the final header-derived recording duration is 23.620854 hours.
 
 ## Ethics
 

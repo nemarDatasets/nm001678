@@ -1,7 +1,7 @@
 {
   "Name": "Data supporting “Behavioural learning engages intrinsic plasticity in the human motor cortex”",
   "BIDSVersion": "1.9.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Benjamin Clennell",
@@ -16,6 +16,10 @@
     "The study was approved by the Research Ethics Committee at King’s College London (Project ID: HR-24/25-39903)."
   ],
   "GeneratedBy": [
+    {
+      "Name": "Source preprocessing (software undocumented)",
+      "Description": "The associated manuscript reports EMG acquisition at 5000 Hz, whereas every deposited source trial has a time-vector-derived sampling frequency of 2000.050001 Hz. The source does not document the downsampling method or software."
+    },
     {
       "Name": "NEMAR raw MATLAB trial-to-BDF converter",
       "Version": "1.0",
