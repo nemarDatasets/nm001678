@@ -2,10 +2,10 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data supporting “Behavioural learning engages intrinsic plasticity in the human motor cortex”",
-  "description": "Raw TMS-EMG recordings from 37 participants studying intrinsic plasticity in the human motor cortex during behavioural motor learning. Measurements with controllable-pulse TMS (cTMS) were taken in five blocks: two before training and three at 5, 30 and 60 minutes after training. The data are a BIDS conversion of a KORDS data record and include EMG from abductor pollicis brevis and abductor digiti minimi, plus the TMS trigger channel.",
-  "methods_description": "Controllable-pulse TMS was delivered with EMG recorded from abductor pollicis brevis and abductor digiti minimi, plus a TMS trigger channel, at about 2000 Hz. Source trials were concatenated within each participant and block in trial order, without filtering, resampling or amplitude scaling. Original trial boundaries and labels are retained as events.",
+  "description": "A BIDS derivative conversion of the TMS-EMG recordings from a study of intrinsic plasticity in the human motor cortex during behavioural motor learning. It contains 37 participants and 185 blocks recorded before and after training (5, 30 and 60 minutes post), using controllable-pulse TMS (cTMS). EMG was recorded from abductor pollicis brevis and abductor digiti minimi, with trial boundaries and labels retained as events.",
+  "methods_description": "Single-pulse cTMS-evoked EMG was recorded from two hand muscles in two pre-training and three post-training sessions. Source trials were concatenated within each block without filtering, resampling or scaling. The source trials have a sampling rate of about 2000 Hz, although the manuscript reports acquisition at 5000 Hz.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Benjamin Clennell": {
       "orcid": "0000-0001-6869-289X"
@@ -30,19 +30,26 @@
       "term": "EMG"
     },
     {
-      "term": "transcranial magnetic stimulation"
+      "term": "Transcranial Magnetic Stimulation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D050781"
     },
     {
-      "term": "motor cortex"
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     },
     {
       "term": "motor learning"
     },
     {
-      "term": "neuroplasticity"
+      "term": "Neuronal Plasticity",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
     },
     {
-      "term": "controllable-pulse TMS"
+      "term": "controllable pulse TMS"
     }
   ],
   "related_identifiers": [
@@ -86,5 +93,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "0904094a0e63ef7cfc7b3d7645113477b8cb35258e67fec55ca31db5447697ba"
+  "source_hash": "36d42437b57e103931ceba149c594036acaac5af444d26cc0fb30c2d06086779"
 }
