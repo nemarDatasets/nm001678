@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data supporting “Behavioural learning engages intrinsic plasticity in the human motor cortex”",
+  "description": "Raw TMS-EMG recordings from 37 participants studying intrinsic plasticity in the human motor cortex during behavioural motor learning. Measurements with controllable-pulse TMS (cTMS) were taken in five blocks: two before training and three at 5, 30 and 60 minutes after training. The data are a BIDS conversion of a KORDS data record and include EMG from abductor pollicis brevis and abductor digiti minimi, plus the TMS trigger channel.",
+  "methods_description": "Controllable-pulse TMS was delivered with EMG recorded from abductor pollicis brevis and abductor digiti minimi, plus a TMS trigger channel, at about 2000 Hz. Source trials were concatenated within each participant and block in trial order, without filtering, resampling or amplitude scaling. Original trial boundaries and labels are retained as events.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Benjamin Clennell": {
       "orcid": "0000-0001-6869-289X"
@@ -20,6 +25,26 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EMG"
+    },
+    {
+      "term": "transcranial magnetic stimulation"
+    },
+    {
+      "term": "motor cortex"
+    },
+    {
+      "term": "motor learning"
+    },
+    {
+      "term": "neuroplasticity"
+    },
+    {
+      "term": "controllable-pulse TMS"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18742/34807857.v1",
@@ -47,14 +72,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data supporting “Behavioural learning engages intrinsic plasticity in the human motor cortex”",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EMG Dataset",
   "modalities": [
     "emg"
   ],
-  "resource_type_specific": "EMG Dataset",
   "sizes": [
     "1.43 GB (186 files)"
   ],
@@ -64,34 +86,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "Raw TMS-EMG recordings from 37 participants acquired with controllable-pulse TMS (cTMS) before and after a motor training session, supporting a study of intrinsic plasticity in the human motor cortex. Data comprise 185 source-defined blocks (two pre-training and three post-training at 5, 30 and 60 minutes) and 35,150 trials, converted to BIDS without filtering or resampling. EMG was recorded from the abductor pollicis brevis and abductor digiti minimi together with the TMS trigger.",
-  "methods_description": "Single-pulse cTMS trials were recorded with EMG from abductor pollicis brevis and abductor digiti minimi plus a TMS trigger channel at about 2000 Hz. Blocks were acquired in five sessions: two before training and three at 5, 30 and 60 minutes after training. Trial arrays were concatenated in trial order within each block, and trial boundaries and labels were retained as events.",
-  "keywords": [
-    {
-      "term": "transcranial magnetic stimulation"
-    },
-    {
-      "term": "Electromyography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
-    },
-    {
-      "term": "Motor Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
-    },
-    {
-      "term": "motor learning"
-    },
-    {
-      "term": "Neuronal Plasticity",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
-    },
-    {
-      "term": "controllable pulse TMS"
-    }
-  ],
-  "source_hash": "834dad5da79293974ff2b17e555ee437eb930289b88cf9fc7d6af3f295d476d2"
+  "source_hash": "0904094a0e63ef7cfc7b3d7645113477b8cb35258e67fec55ca31db5447697ba"
 }
