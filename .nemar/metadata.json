@@ -1,0 +1,97 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Benjamin Clennell": {
+      "orcid": "0000-0001-6869-289X"
+    },
+    "Binyu Luo": {},
+    "Kei Tung Lam": {},
+    "Yu Hu": {},
+    "Angel V. Peterchev": {
+      "orcid": "0000-0002-4385-065X"
+    },
+    "Ricci Hannah": {
+      "orcid": "0000-0001-5379-3292",
+      "affiliations": [
+        {
+          "name": "King’s College London, London, UK"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.18742/34807857.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.18742/c.8820267.v1",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "10.64898/2026.11.19.767269",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001678",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001678",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data supporting “Behavioural learning engages intrinsic plasticity in the human motor cortex”",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "emg"
+  ],
+  "resource_type_specific": "EMG Dataset",
+  "sizes": [
+    "1.43 GB (186 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Raw TMS-EMG recordings from 37 participants acquired with controllable-pulse TMS (cTMS) before and after a motor training session, supporting a study of intrinsic plasticity in the human motor cortex. Data comprise 185 source-defined blocks (two pre-training and three post-training at 5, 30 and 60 minutes) and 35,150 trials, converted to BIDS without filtering or resampling. EMG was recorded from the abductor pollicis brevis and abductor digiti minimi together with the TMS trigger.",
+  "methods_description": "Single-pulse cTMS trials were recorded with EMG from abductor pollicis brevis and abductor digiti minimi plus a TMS trigger channel at about 2000 Hz. Blocks were acquired in five sessions: two before training and three at 5, 30 and 60 minutes after training. Trial arrays were concatenated in trial order within each block, and trial boundaries and labels were retained as events.",
+  "keywords": [
+    {
+      "term": "transcranial magnetic stimulation"
+    },
+    {
+      "term": "Electromyography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "motor learning"
+    },
+    {
+      "term": "Neuronal Plasticity",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009473"
+    },
+    {
+      "term": "controllable pulse TMS"
+    }
+  ],
+  "source_hash": "834dad5da79293974ff2b17e555ee437eb930289b88cf9fc7d6af3f295d476d2"
+}
